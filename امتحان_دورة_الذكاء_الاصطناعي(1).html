@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>امتحان دورة الذكاء الاصطناعي</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f6f8;margin:0;padding:20px;color:#222}
+.container{max-width:850px;margin:auto;background:#fff;padding:25px;border-radius:14px;box-shadow:0 4px 18px #0002}
+h1{text-align:center;color:#174ea6}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px}
+input{width:100%;box-sizing:border-box;padding:11px;border:1px solid #bbb;border-radius:7px;font-size:16px}
+.timer{position:sticky;top:0;background:#174ea6;color:white;padding:12px;text-align:center;border-radius:8px;font-size:20px;font-weight:bold;margin-bottom:20px}
+.q{border:1px solid #ddd;border-radius:10px;padding:15px;margin:15px 0;background:#fafafa}
+.q h3{margin-top:0;font-size:18px}
+label{display:block;padding:9px;border-radius:6px;cursor:pointer}
+label:hover{background:#eef4ff}
+button{display:block;margin:25px auto;padding:13px 35px;border:0;border-radius:8px;background:#174ea6;color:white;font-size:18px;cursor:pointer}
+#result{text-align:center;font-size:22px;font-weight:bold;margin-top:20px}
+@media(max-width:600px){.info{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>امتحان دورة الذكاء الاصطناعي</h1>
+<div class="info">
+<input id="name" placeholder="اسم الممتحن">
+<input id="phone" placeholder="رقم الهاتف" inputmode="numeric">
+<input id="dept" placeholder="القسم">
+</div>
+<div class="timer">الوقت المتبقي: <span id="time">45:00</span></div>
+<form id="exam">
+
+<div class="q"><h3>1) ما المقصود بالذكاء الاصطناعي؟</h3>
+<label><input type="radio" name="q1" value="a"> تخزين الملفات فقط</label>
+<label><input type="radio" name="q1" value="b"> قدرة الأنظمة على تنفيذ مهام تتطلب عادةً ذكاءً بشريًا</label>
+<label><input type="radio" name="q1" value="c"> زيادة سرعة الإنترنت</label>
+<label><input type="radio" name="q1" value="d"> تصميم الأجهزة فقط</label></div>
+
+<div class="q"><h3>2) أي مما يلي يُعد من تطبيقات الذكاء الاصطناعي؟</h3>
+<label><input type="radio" name="q2" value="a"> التعرف على الصور</label>
+<label><input type="radio" name="q2" value="b"> الكابل الكهربائي</label>
+<label><input type="radio" name="q2" value="c"> الطابعة التقليدية فقط</label>
+<label><input type="radio" name="q2" value="d"> لوحة المفاتيح</label></div>
+
+<div class="q"><h3>3) ما هو تعلم الآلة Machine Learning؟</h3>
+<label><input type="radio" name="q3" value="a"> تعليم الحاسوب من خلال البيانات لاكتشاف الأنماط واتخاذ التنبؤات</label>
+<label><input type="radio" name="q3" value="b"> إصلاح شاشة الكمبيوتر</label>
+<label><input type="radio" name="q3" value="c"> ضغط الملفات فقط</label>
+<label><input type="radio" name="q3" value="d"> تشغيل الجهاز</label></div>
+
+<div class="q"><h3>4) ما أهمية البيانات في أنظمة الذكاء الاصطناعي؟</h3>
+<label><input type="radio" name="q4" value="a"> لا أهمية لها</label>
+<label><input type="radio" name="q4" value="b"> تُستخدم لتدريب النماذج وتحسين نتائجها</label>
+<label><input type="radio" name="q4" value="c"> تستخدم للطباعة فقط</label>
+<label><input type="radio" name="q4" value="d"> تمنع تشغيل النموذج</label></div>
+
+<div class="q"><h3>5) ماذا يعني Prompt عند استخدام أدوات الذكاء الاصطناعي التوليدي؟</h3>
+<label><input type="radio" name="q5" value="a"> كلمة مرور الجهاز</label>
+<label><input type="radio" name="q5" value="b"> التعليمات أو الطلب الذي يوجه النموذج</label>
+<label><input type="radio" name="q5" value="c"> نوع من الطابعات</label>
+<label><input type="radio" name="q5" value="d"> ملف صوتي</label></div>
+
+<div class="q"><h3>6) أي صياغة Prompt أفضل للحصول على إجابة دقيقة؟</h3>
+<label><input type="radio" name="q6" value="a"> اكتب حاجة</label>
+<label><input type="radio" name="q6" value="b"> اعمل أي حاجة عن الذكاء</label>
+<label><input type="radio" name="q6" value="c"> اشرح مفهوم تعلم الآلة بالعربية في 5 نقاط مع مثال عملي</label>
+<label><input type="radio" name="q6" value="d"> AI</label></div>
+
+<div class="q"><h3>7) ما المقصود بالذكاء الاصطناعي التوليدي Generative AI؟</h3>
+<label><input type="radio" name="q7" value="a"> أنظمة تستطيع إنشاء محتوى جديد مثل النصوص والصور</label>
+<label><input type="radio" name="q7" value="b"> برنامج لمكافحة الفيروسات فقط</label>
+<label><input type="radio" name="q7" value="c"> نظام تشغيل</label>
+<label><input type="radio" name="q7" value="d"> قاعدة بيانات فقط</label></div>
+
+<div class="q"><h3>8) ما هو النموذج اللغوي الكبير LLM؟</h3>
+<label><input type="radio" name="q8" value="a"> نموذج مدرب على كميات كبيرة من النصوص لفهم وتوليد اللغة</label>
+<label><input type="radio" name="q8" value="b"> جهاز تخزين</label>
+<label><input type="radio" name="q8" value="c"> برنامج محاسبي فقط</label>
+<label><input type="radio" name="q8" value="d"> نوع شاشة</label></div>
+
+<div class="q"><h3>9) ما المقصود بـ Hallucination في نماذج الذكاء الاصطناعي؟</h3>
+<label><input type="radio" name="q9" value="a"> توقف الإنترنت</label>
+<label><input type="radio" name="q9" value="b"> تقديم معلومات تبدو صحيحة لكنها غير صحيحة أو غير مدعومة</label>
+<label><input type="radio" name="q9" value="c"> زيادة مساحة التخزين</label>
+<label><input type="radio" name="q9" value="d"> تشفير البيانات</label></div>
+
+<div class="q"><h3>10) لماذا يجب التحقق من المعلومات التي يقدمها الذكاء الاصطناعي؟</h3>
+<label><input type="radio" name="q10" value="a"> لأن النموذج قد يخطئ أو يقدم معلومات غير دقيقة</label>
+<label><input type="radio" name="q10" value="b"> لأنه لا يستطيع الكتابة</label>
+<label><input type="radio" name="q10" value="c"> لأنه لا يعمل إلا بدون إنترنت</label>
+<label><input type="radio" name="q10" value="d"> لا توجد حاجة للتحقق</label></div>
+
+<div class="q"><h3>11) ما المقصود بمعالجة اللغة الطبيعية NLP؟</h3>
+<label><input type="radio" name="q11" value="a"> التعامل مع اللغة البشرية بواسطة الحاسوب</label>
+<label><input type="radio" name="q11" value="b"> صيانة الشبكات</label>
+<label><input type="radio" name="q11" value="c"> تصميم الدوائر</label>
+<label><input type="radio" name="q11" value="d"> تخزين الصور</label></div>
+
+<div class="q"><h3>12) أي مثال يمثل استخدامًا مناسبًا للذكاء الاصطناعي في العمل؟</h3>
+<label><input type="radio" name="q12" value="a"> تحليل بيانات وتقارير لمساعدة الموظف في اتخاذ القرار</label>
+<label><input type="radio" name="q12" value="b"> ترك جميع القرارات المهمة للنظام دون مراجعة</label>
+<label><input type="radio" name="q12" value="c"> مشاركة كلمات المرور مع النموذج</label>
+<label><input type="radio" name="q12" value="d"> حذف البيانات الأصلية</label></div>
+
+<div class="q"><h3>13) ما أفضل تصرف عند إدخال بيانات حساسة في أداة ذكاء اصطناعي؟</h3>
+<label><input type="radio" name="q13" value="a"> إدخالها كاملة دون تفكير</label>
+<label><input type="radio" name="q13" value="b"> الالتزام بسياسة المؤسسة وعدم مشاركة بيانات حساسة دون تصريح</label>
+<label><input type="radio" name="q13" value="c"> نشرها على الإنترنت أولًا</label>
+<label><input type="radio" name="q13" value="d"> إرسال كلمات المرور</label></div>
+
+<div class="q"><h3>14) ما الفرق الأساسي بين AI وMachine Learning؟</h3>
+<label><input type="radio" name="q14" value="a"> تعلم الآلة أحد الأساليب/المجالات داخل الذكاء الاصطناعي</label>
+<label><input type="radio" name="q14" value="b"> لا يوجد فرق إطلاقًا</label>
+<label><input type="radio" name="q14" value="c"> AI نوع من الطابعات</label>
+<label><input type="radio" name="q14" value="d"> تعلم الآلة لا يستخدم البيانات</label></div>
+
+<div class="q"><h3>15) ما فائدة تقسيم الطلب إلى خطوات واضحة عند استخدام الذكاء الاصطناعي؟</h3>
+<label><input type="radio" name="q15" value="a"> تقليل وضوح المطلوب</label>
+<label><input type="radio" name="q15" value="b"> مساعدة النموذج على فهم المهمة وإنتاج نتيجة أكثر تنظيمًا</label>
+<label><input type="radio" name="q15" value="c"> إيقاف النموذج</label>
+<label><input type="radio" name="q15" value="d"> حذف السياق</label></div>
+
+<div class="q"><h3>16) ماذا يعني أن نموذجًا لديه تحيز Bias؟</h3>
+<label><input type="radio" name="q16" value="a"> قد ينتج نتائج غير عادلة بسبب البيانات أو طريقة تصميمه</label>
+<label><input type="radio" name="q16" value="b"> أنه يعمل بسرعة أكبر دائمًا</label>
+<label><input type="radio" name="q16" value="c"> أنه لا يحتاج إلى بيانات</label>
+<label><input type="radio" name="q16" value="d"> أنه جهاز إلكتروني</label></div>
+
+<div class="q"><h3>17) أي من التالي يساعد على تحسين جودة إجابة الذكاء الاصطناعي؟</h3>
+<label><input type="radio" name="q17" value="a"> تحديد الهدف والجمهور والشكل المطلوب للنتيجة</label>
+<label><input type="radio" name="q17" value="b"> كتابة طلب غامض جدًا</label>
+<label><input type="radio" name="q17" value="c"> حذف المعلومات المهمة</label>
+<label><input type="radio" name="q17" value="d"> عدم مراجعة الناتج</label></div>
+
+<div class="q"><h3>18) عند استخدام AI لكتابة تقرير رسمي، ما الإجراء الأفضل؟</h3>
+<label><input type="radio" name="q18" value="a"> نسخ الناتج كما هو دائمًا</label>
+<label><input type="radio" name="q18" value="b"> مراجعة المحتوى والأرقام والمصادر قبل اعتماده</label>
+<label><input type="radio" name="q18" value="c"> حذف المصادر</label>
+<label><input type="radio" name="q18" value="d"> عدم قراءة التقرير</label></div>
+
+<div class="q"><h3>19) ما المقصود بـ Computer Vision؟</h3>
+<label><input type="radio" name="q19" value="a"> قدرة الأنظمة على تحليل وفهم الصور أو الفيديو</label>
+<label><input type="radio" name="q19" value="b"> حماية الشاشة من الكسر</label>
+<label><input type="radio" name="q19" value="c"> زيادة سرعة الإنترنت</label>
+<label><input type="radio" name="q19" value="d"> كتابة المستندات فقط</label></div>
+
+<div class="q"><h3>20) ما أفضل قاعدة عند الاعتماد على الذكاء الاصطناعي في العمل؟</h3>
+<label><input type="radio" name="q20" value="a"> اعتباره مصدرًا معصومًا من الخطأ</label>
+<label><input type="radio" name="q20" value="b"> استخدامه كمساعد مع مراجعة الإنسان للنتائج المهمة</label>
+<label><input type="radio" name="q20" value="c"> مشاركة كل بيانات الشركة معه</label>
+<label><input type="radio" name="q20" value="d"> عدم التحقق من أي معلومة</label></div>
+
+<button type="button" onclick="submitExam()">إنهاء الامتحان وإظهار النتيجة</button>
+</form>
+<div id="result"></div>
+</div>
+
+<script>
+const answers={q1:"b",q2:"a",q3:"a",q4:"b",q5:"b",q6:"c",q7:"a",q8:"a",q9:"b",q10:"a",q11:"a",q12:"a",q13:"b",q14:"a",q15:"b",q16:"a",q17:"a",q18:"b",q19:"a",q20:"b"};
+let seconds=45*60, submitted=false;
+const timer=setInterval(()=>{
+ if(submitted)return;
+ let m=Math.floor(seconds/60),s=seconds%60;
+ document.getElementById("time").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");
+ if(seconds<=0){clearInterval(timer);submitExam(true);}
+ seconds--;
+},1000);
+
+function submitExam(auto=false){
+ if(submitted)return;
+ submitted=true;
+ clearInterval(timer);
+ let score=0;
+ for(let i=1;i<=20;i++){
+  const x=document.querySelector('input[name="q'+i+'"]:checked');
+  if(x && x.value===answers["q"+i])score++;
+ }
+ const name=document.getElementById("name").value || "غير مسجل";
+ document.getElementById("result").innerHTML=
+ `النتيجة: ${score} من 20<br>النسبة: ${(score/20*100)}%<br>الممتحن: ${name}`+
+ (auto ? "<br>انتهى الوقت." : "");
+ document.querySelectorAll("input").forEach(x=>x.disabled=true);
+ document.querySelector("button").disabled=true;
+}
+</script>
+</body>
+</html>
